@@ -1,3 +1,9 @@
+## Auteurs
+
+* **Nahla CHAARA**
+* **Abdelhakim MENINA**
+
+
 # API REST - Réservation de Créneaux Horaires
 
 API REST développée avec **Node.js** et **Express** permettant à des utilisateurs de créer un compte, de se connecter via un système de jeton simplifié, de consulter des créneaux horaires prédéfinis et de réserver un créneau disponible.
